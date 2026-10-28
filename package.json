@@ -1,0 +1,10 @@
+{
+  "name": "deal-to-payout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive model of a talent agency commission and payout spine, with the Zoho data model and Deluge review gate behind it.",
+  "scripts": {
+    "dev": "node init && npx --yes serve . -l 3000",
+    "start": "node init && npx --yes serve . -l 3000"
+  }
+}
